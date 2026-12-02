@@ -219,7 +219,6 @@ redirect_from:
   <div class="publication-journal">
     <span class="journal-name"><em>Neural Information Processing Systems (NeurIPS)</em></span>
     <span class="publication-year">(2026)</span>
-    <span class="journal-badge">Accepted</span>
   </div>
   <div class="publication-links">
     <a href="https://arxiv.org/abs/2611.11226" class="pub-link" target="_blank">Paper ↗</a>
